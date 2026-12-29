@@ -4,6 +4,8 @@ Parse **1688 / Taobao / Tmall / JD / Pinduoduo / Xianyu** product links into cle
 
 Built for sourcing agents, dropshipping tools and anyone who receives a wall of pasted Chinese marketplace links in chat.
 
+**Try it in your browser (free, no sign-up):** [okgee.github.io/1688-link-parser/tool.html](https://okgee.github.io/1688-link-parser/tool.html) — paste a batch of links, get canonical URLs and a landed-cost estimate.
+
 ## Install
 
 ```bash
