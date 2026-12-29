@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://okgee.github.io/1688-link-parser/tool.html">
+<title>Free 1688 / Taobao link parser &amp; landed-cost calculator — EastBridge</title>
+<meta name="description" content="Paste any 1688, Taobao, Tmall, JD or Pinduoduo link to clean it, batch-extract product IDs, and estimate chargeable weight and landed cost to your country. Free, no sign-up, runs in your browser.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"EastBridge 1688 / Taobao Link Parser","url":"https://okgee.github.io/1688-link-parser/tool.html","applicationCategory":"BusinessApplication","operatingSystem":"Any (browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Batch-parse 1688, Taobao, Tmall, JD, Pinduoduo and Xianyu product links into clean canonical URLs and estimate landed cost with chargeable weight.","publisher":{"@type":"Organization","name":"EastBridge Sourcing","url":"https://okgee.github.io/1688-link-parser/"}}
+</script>
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--ink:#16202c;--muted:#5b6675;--line:#e3e7ec;--brand:#0b6ef6;--brand-2:#0a57c2;--ok:#168a4a;--warn:#b7791f;--bad:#c53030}
+*{box-sizing:border-box}html,body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:var(--brand);text-decoration:none}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}.narrow{max-width:760px}
+.nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav-inner{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-weight:800;font-size:20px;color:var(--ink)}.brand span{color:var(--brand)}
+.nav nav{display:flex;gap:18px;align-items:center}.nav nav a{color:var(--muted);font-weight:500}.nav nav a:hover{color:var(--ink)}.nav nav a.btn{color:#fff}.nav nav a.btn:hover{color:#fff}
+.hero{background:linear-gradient(135deg,#0b2a5b,#0b6ef6);color:#fff;padding:44px 0 36px}.hero h1{font-size:32px;line-height:1.15;margin:0 0 14px}.lead{font-size:16px;max-width:760px;opacity:.92}
+.hero-actions{display:flex;gap:12px;margin-top:0;flex-wrap:wrap;align-items:center}.trust{display:flex;gap:22px;list-style:none;padding:0;margin:26px 0 0;flex-wrap:wrap;font-size:14px;opacity:.9}.trust li::before{content:"✓";margin-right:6px;font-weight:700}
+.btn{display:inline-block;background:var(--brand);color:#fff;border:0;border-radius:8px;padding:12px 20px;font-weight:600;cursor:pointer;font-size:15px;transition:.15s}.btn:hover{background:var(--brand-2)}.btn.small{padding:8px 14px;font-size:14px}.btn.ghost2{background:#eef2f7;color:var(--ink);text-decoration:none}.btn.ghost2:hover{background:#e0e6ee}
+.section{padding:56px 0}.section.alt{background:#fff}.section h2{font-size:28px;margin:0 0 10px}.sub{color:var(--muted);margin:0 0 24px}
+.grid{display:grid;gap:20px}.grid.three{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.quote-box{display:grid;grid-template-columns:1fr 1fr;gap:24px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.quote-form{display:grid;gap:14px}.quote-form label,.contact-form label{display:grid;gap:6px;font-weight:600;font-size:14px}.contact-form{display:grid;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+input,select,textarea{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;width:100%}input:focus,select:focus,textarea:focus{outline:2px solid var(--brand);border-color:transparent}
+.quote-result table,.table{width:100%;border-collapse:collapse}.quote-result td{padding:8px 0;border-bottom:1px solid var(--line)}.quote-result td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.total{font-size:20px;margin:14px 0 4px}.note,.muted{color:var(--muted);font-size:14px}
+.status{min-height:20px;font-weight:600}.status.ok{color:var(--ok)}.status.err{color:var(--bad)}
+.footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+.table{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}.table th,.table td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.table th{background:#f0f3f7;font-weight:600}
+.badge{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:600;background:#e8f0fe;color:var(--brand-2)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px}
+@media (max-width:820px){.quote-box{grid-template-columns:1fr}.hero h1{font-size:26px}.table{display:block;overflow-x:auto;white-space:nowrap}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="./">East<span>Bridge</span></a>
+    <nav>
+      <a href="./">Services</a>
+      <a href="./tool.html">Free tool</a>
+      <a class="btn small" href="./#contact">Talk to us</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Free 1688 &amp; Taobao link parser + landed-cost calculator</h1>
+    <p class="lead">Paste messy Chinese marketplace links (even copied from WeChat with a Chinese title). Get clean canonical URLs, product IDs, chargeable weight and a full landed-cost estimate. No sign-up, nothing leaves your browser.</p>
+  </div>
+</section>
+
+<section class="section" id="links">
+  <div class="wrap">
+    <h2>1. Parse product links</h2>
+    <p class="sub">Supports 1688, Taobao, Tmall, JD, Pinduoduo, Xianyu. Short links (m.tb.cn, u.jd.com) must be opened once first.</p>
+    <div class="contact-form">
+      <label>Paste one or many links (one per line, or a whole chat export)<textarea id="links-in" rows="6" placeholder="【淘宝】限时特价 https://item.taobao.com/item.htm?id=998877665544 点击链接 直接打开&#10;https://detail.1688.com/offer/678901234567.html?spm=a360q.8274423.0.0&#10;https://item.jd.com/100012043978.html"></textarea></label>
+      <div class="hero-actions"><button class="btn" id="parse-btn">Parse links</button><button class="btn ghost2" id="clear-btn" type="button">Clear</button><span id="parse-status" class="status"></span></div>
+      <table class="table" id="links-table" hidden>
+        <thead><tr><th>#</th><th>Platform</th><th>Product ID</th><th>Canonical URL</th><th></th></tr></thead>
+        <tbody id="links-rows"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="cost">
+  <div class="wrap">
+    <h2>2. Estimate landed cost</h2>
+    <p class="sub">Chargeable weight = max(actual, volumetric) rounded up to 0.5 kg. Service fee 8% of goods value, minimum ¥70 — the same rule we quote with.</p>
+    <div class="quote-box">
+      <form id="cost-form" class="quote-form">
+        <label>Item price on marketplace (CNY ¥)<input type="number" name="goods" step="0.01" value="320" min="0" required></label>
+        <label>Seller → China warehouse freight (CNY ¥, 0 if 包邮)<input type="number" name="domestic" step="0.01" value="12" min="0"></label>
+        <label>Packed actual weight (kg)<input type="number" name="kg" step="0.01" value="1.2" min="0" required></label>
+        <div class="grid three" style="gap:10px">
+          <label>L (cm)<input type="number" name="l" step="0.1" value="40" min="0"></label>
+          <label>W (cm)<input type="number" name="w" step="0.1" value="30" min="0"></label>
+          <label>H (cm)<input type="number" name="h" step="0.1" value="20" min="0"></label>
+        </div>
+        <label>Freight line (USD per chargeable kg)<select name="line">
+          <option value="8">Express (DHL / EMS) — ~$8/kg</option>
+          <option value="6" selected>Air line (YunExpress etc.) — ~$6/kg</option>
+          <option value="3.5">Economy / sea-air — ~$3.5/kg</option>
+        </select></label>
+        <label>Destination duty rate (%)<input type="number" name="duty" step="0.1" value="0" min="0"></label>
+        <label>USD → CNY rate<input type="number" name="fx" step="0.01" value="7.1" min="1"></label>
+        <button class="btn" type="submit">Estimate</button>
+      </form>
+      <div id="cost-result" class="quote-result" hidden>
+        <table><tbody id="cost-rows"></tbody></table>
+        <p class="total">Landed total: <strong id="cost-total"></strong></p>
+        <p class="note">Estimate only. Final quote depends on the actual packed weight, route availability and your country's import rules. <a href="./#contact">Request a firm quote</a> — we reply within 12 hours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap narrow">
+    <h2>Why this exists</h2>
+    <p class="sub">We run a purchasing service for overseas buyers and small e-commerce sellers: we buy on 1688 / Taobao / JD, photograph the goods at our warehouse, consolidate and ship worldwide. The parser above is the same code we use internally — it's also <a href="https://github.com/okgee/1688-link-parser" rel="noopener">open source on GitHub</a> (MIT).</p>
+    <ul class="trust" style="color:var(--ink);opacity:1">
+      <li>Itemised quotes: product, freight, fee — every line visible</li>
+      <li>QC photos before anything ships</li>
+      <li>Pay via PayPal with buyer protection</li>
+    </ul>
+    <p style="margin-top:18px"><a class="btn" href="./#contact">Start a request</a></p>
+  </div>
+</section>
+
+<footer class="footer"><div class="wrap">EastBridge Sourcing · Shenzhen · <a href="mailto:admin@aipayminder.com">admin@aipayminder.com</a> · <a href="https://okgee.github.io/1688-link-parser/">Industrial sourcing</a></div></footer>
+
+<script>
+(function () {
+  const $ = (s, r = document) => r.querySelector(s);
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  // ---------- parser (mirrors github.com/okgee/1688-link-parser, browser build) ----------
+  const PLATFORMS = [
+    ['1688', /(^|\.)1688\.com$/i, /\/offer\/(\d+)\.html/i, (id) => 'https://detail.1688.com/offer/' + id + '.html'],
+    ['taobao', /(^|\.)(world\.)?taobao\.com$/i, /[?&]id=(\d+)/i, (id) => 'https://item.taobao.com/item.htm?id=' + id],
+    ['tmall', /(^|\.)tmall\.com$/i, /[?&]id=(\d+)/i, (id) => 'https://detail.tmall.com/item.htm?id=' + id],
+    ['jd', /(^|\.)jd\.com$/i, /\/(\d+)\.html/i, (id) => 'https://item.jd.com/' + id + '.html'],
+    ['pinduoduo', /(^|\.)yangkeduo\.com$/i, /[?&]goods_id=(\d+)/i, (id) => 'https://mobile.yangkeduo.com/goods.html?goods_id=' + id],
+    ['xianyu', /(^|\.)(goofish\.com|2\.taobao\.com)$/i, /[?&]id=(\d+)/i, (id) => 'https://2.taobao.com/item.htm?id=' + id]
+  ];
+  function parse(raw) {
+    let u; try { u = new URL(raw); } catch { return null; }
+    for (const [name, hostRe, idRe, build] of PLATFORMS) {
+      if (!hostRe.test(u.hostname)) continue;
+      const m = raw.match(idRe) || (u.pathname + u.search).match(idRe);
+      if (!m) return null;
+      return { platform: name, id: m[1], canonicalUrl: build(m[1]) };
+    }
+    return null;
+  }
+  function parseMany(text) {
+    const out = [], seen = new Set(), re = /https?:\/\/[^\s"'<>]+/gi;
+    let m;
+    while ((m = re.exec(String(text || '')))) {
+      const r = parse(m[0]);
+      if (r && !seen.has(r.platform + r.id)) { seen.add(r.platform + r.id); out.push(r); }
+    }
+    return out;
+  }
+
+  // ---------- landed cost (same formula as the npm package; runs locally) ----------
+  function chargeableWeight(actualKg, cm, divisor = 5000, step = 0.5) {
+    const vol = cm ? (Number(cm.l) * Number(cm.w) * Number(cm.h)) / divisor : 0;
+    const w = Math.max(Number(actualKg) || 0, Number.isFinite(vol) && vol > 0 ? vol : 0);
+    return Math.ceil(w / step) * step;
+  }
+  function landedCost(o) {
+    const goods = Number(o.goodsCNY) || 0;
+    const domestic = Number(o.domesticShipCNY) || 0;
+    const fx = Number(o.usdCny) || 7.1;
+    const service = Math.max(goods * 8 / 100, 70);
+    const cw = chargeableWeight(o.actualKg, o.cm);
+    const freightUSD = cw * (Number(o.ratePerKgUSD) || 0);
+    const dutyUSD = (goods / fx) * ((Number(o.dutyPct) || 0) / 100);
+    const subtotalCNY = goods + domestic + service;
+    const totalUSD = subtotalCNY / fx + freightUSD + dutyUSD;
+    return {
+      chargeableKg: cw,
+      usd: {
+        goods: +(goods / fx).toFixed(2), domesticShip: +(domestic / fx).toFixed(2), serviceFee: +(service / fx).toFixed(2),
+        freight: +freightUSD.toFixed(2), duty: +dutyUSD.toFixed(2), total: +totalUSD.toFixed(2)
+      }
+    };
+  }
+
+  // ---------- link parser UI ----------
+  const input = $('#links-in'), table = $('#links-table'), tbody = $('#links-rows'), status = $('#parse-status');
+  function runParse() {
+    const list = parseMany(input.value);
+    if (!list.length) {
+      table.hidden = true; status.className = 'status err';
+      status.textContent = input.value.trim() ? 'No supported links found. Short links (m.tb.cn, u.jd.com) need to be opened first.' : 'Paste one or more links above.';
+      return;
+    }
+    status.className = 'status ok'; status.textContent = list.length + ' link' + (list.length > 1 ? 's' : '') + ' parsed.';
+    tbody.innerHTML = list.map((r, i) =>
+      '<tr><td>' + (i + 1) + '</td><td><span class="badge">' + esc(r.platform) + '</span></td><td><code>' + esc(r.id) + '</code></td>' +
+      '<td style="white-space:normal;word-break:break-all"><a href="' + esc(r.canonicalUrl) + '" target="_blank" rel="noopener">' + esc(r.canonicalUrl) + '</a></td>' +
+      '<td><button class="btn small copy-link" data-url="' + esc(r.canonicalUrl) + '">Copy</button></td></tr>'
+    ).join('');
+    table.hidden = false;
+    tbody.querySelectorAll('.copy-link').forEach((b) => b.addEventListener('click', () => {
+      navigator.clipboard && navigator.clipboard.writeText(b.dataset.url).then(() => { b.textContent = 'Copied'; }, () => {});
+    }));
+  }
+  $('#parse-btn').addEventListener('click', runParse);
+  $('#clear-btn').addEventListener('click', () => { input.value = ''; table.hidden = true; status.textContent = ''; input.focus(); });
+
+  // ---------- landed cost UI ----------
+  const form = $('#cost-form');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const fd = new FormData(form);
+    const cmVals = [fd.get('l'), fd.get('w'), fd.get('h')].map(Number);
+    const cm = cmVals.every((x) => Number.isFinite(x) && x > 0) ? { l: cmVals[0], w: cmVals[1], h: cmVals[2] } : undefined;
+    const d = landedCost({
+      goodsCNY: +fd.get('goods'), domesticShipCNY: +fd.get('domestic'), actualKg: +fd.get('kg'),
+      cm, ratePerKgUSD: +fd.get('line'), usdCny: +fd.get('fx'), dutyPct: +fd.get('duty')
+    });
+    const rows = [
+      ['Chargeable weight', d.chargeableKg + ' kg'],
+      ['Item price', '$' + d.usd.goods.toFixed(2)],
+      ['Domestic freight (seller → warehouse)', '$' + d.usd.domesticShip.toFixed(2)],
+      ['Service fee (8%, min ¥70)', '$' + d.usd.serviceFee.toFixed(2)],
+      ['International freight (' + d.chargeableKg + ' kg × $' + (+fd.get('line')).toFixed(2) + ')', '$' + d.usd.freight.toFixed(2)],
+      ['Estimated duty', '$' + d.usd.duty.toFixed(2)]
+    ];
+    $('#cost-rows').innerHTML = rows.map(([label, val]) => '<tr><td>' + esc(label) + '</td><td>' + esc(val) + '</td></tr>').join('') +
+      '<tr style="font-weight:700"><td>Landed total</td><td>$' + d.usd.total.toFixed(2) + '</td></tr>';
+    $('#cost-total').textContent = '$' + d.usd.total.toFixed(2);
+    $('#cost-result').hidden = false;
+  });
+})();
+</script>
+</body>
+</html>
