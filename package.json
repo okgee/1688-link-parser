@@ -1,0 +1,11 @@
+{
+  "name": "link1688-parser",
+  "version": "1.0.0",
+  "description": "Parse 1688 / Taobao / Tmall / JD / Pinduoduo product links into clean IDs, with shipping-weight and landed-cost estimation helpers. Zero dependencies.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": { "test": "node test.js" },
+  "keywords": ["1688", "taobao", "sourcing", "china", "parser", "shipping"],
+  "license": "MIT",
+  "files": ["index.js", "index.d.ts", "README.md"]
+}
