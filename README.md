@@ -75,6 +75,10 @@ See `index.d.ts`. All functions are pure and never throw on bad input (`parse` r
 npm test
 ```
 
+## Examples
+
+- [`examples/rl-env-ci-fix/`](examples/rl-env-ci-fix/) — a Harbor-style reinforcement-learning environment built on this library: the model is dropped into a repository where `npm test` fails and the GitHub Actions workflow is misconfigured, and must fix both. Includes a deterministic scorer and a golden reference solution.
+
 ## Who uses this
 
 Built and maintained by [EastBridge Sourcing](https://okgee.github.io/1688-link-parser/), a Shenzhen-based purchasing agent for 1688 / Taobao / JD. We use this library to turn a client's pasted links into an itemised quote (product price, domestic freight, service fee, int'l freight, duty) in minutes. If you need someone on the ground in China to buy, QC and ship, [get in touch](https://okgee.github.io/1688-link-parser/#contact) — or write to `admin@aipayminder.com`.
