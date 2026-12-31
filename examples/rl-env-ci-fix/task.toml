@@ -1,0 +1,32 @@
+# Harbor-style task metadata for rl-env-ci-fix.
+# See https://harborframework.com for the task.toml spec (fields below are the
+# common subset; unknown fields are ignored by most harnesses).
+
+[task]
+name = "ci-fix-1688-tier-parser"
+version = "0.1.0"
+description = "Debug a broken CI pipeline: one nonexistent Node version, one `npm ci` without a lockfile, and one off-by-one in a MOQ tier parser."
+difficulty = "easy"
+category = "software-engineering"
+tags = ["ci", "github-actions", "node", "debugging", "off-by-one"]
+
+[environment]
+dockerfile = "Dockerfile"
+workdir = "/app/repo"
+
+[agent]
+max_steps = 40
+timeout_seconds = 900
+
+[verifier]
+command = "python3 /app/tests/score.py /app/repo"
+pass_threshold = 1.0
+
+[[verifier.weights]]
+tests_pass = 0.4
+workflow_valid = 0.3
+minimal_fix = 0.2
+solution_note = 0.1
+
+[network]
+mode = "no-network"
