@@ -1,0 +1,13 @@
+{
+  "name": "link1688-tier-parser",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Toy module used by the rl-env-ci-fix reinforcement-learning environment. Parses a 1688 MOQ tier table and returns the unit price for a requested quantity.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
