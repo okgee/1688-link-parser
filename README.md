@@ -4,7 +4,7 @@ Parse **1688 / Taobao / Tmall / JD / Pinduoduo / Xianyu** product links into cle
 
 Built for sourcing agents, dropshipping tools and anyone who receives a wall of pasted Chinese marketplace links in chat.
 
-**Try it in your browser (free, no sign-up):** [okgee.github.io/1688-link-parser/tool.html](https://okgee.github.io/1688-link-parser/tool.html) — paste a batch of links, get canonical URLs and a landed-cost estimate.
+**Try it in your browser (free, no sign-up):** [www.aipayminder.com/guide/tool.html](https://www.aipayminder.com/guide/tool.html) — paste a batch of links, get canonical URLs and a landed-cost estimate.
 
 ## Install
 
@@ -81,7 +81,7 @@ npm test
 
 ## Who uses this
 
-Built and maintained by [EastBridge Sourcing](https://okgee.github.io/1688-link-parser/), a Shenzhen-based purchasing agent for 1688 / Taobao / JD. We use this library to turn a client's pasted links into an itemised quote (product price, domestic freight, service fee, int'l freight, duty) in minutes. If you need someone on the ground in China to buy, QC and ship, [get in touch](https://okgee.github.io/1688-link-parser/#contact) — or write to `admin@aipayminder.com`.
+Built and maintained by [EastBridge Sourcing](https://www.aipayminder.com/guide/), a Shenzhen-based purchasing agent for 1688 / Taobao / JD. We use this library to turn a client's pasted links into an itemised quote (product price, domestic freight, service fee, int'l freight, duty) in minutes. If you need someone on the ground in China to buy, QC and ship, [get in touch](https://www.aipayminder.com/eastbridge/contact) — or write to `admin@aipayminder.com`.
 
 ## License
 
