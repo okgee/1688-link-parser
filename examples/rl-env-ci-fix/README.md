@@ -39,6 +39,30 @@ Two independent defects, both of which must be fixed for a full score:
 
 The environment is deterministic: same repository, same tests, same scorer.
 
+## Build reproducibility (revised 1 Jan 2027 after review feedback)
+
+The Dockerfile follows three rules so that a cold build in a clean daemon succeeds
+and gives the same image every time:
+
+1. **Base image pinned by digest.** `node:22-bookworm-slim@sha256:c88745c2…` is the
+   multi-arch index digest (tag pushed 2026-12-19). A tag can be re-pushed; a digest
+   cannot. To update, resolve the new index digest and change this one line.
+2. **One external package, and it is not optional.** `python3` is installed because
+   `tests/score.py` (the verifier) is Python. `git` was removed: with
+   `network_mode = "no-network"` the agent cannot clone or fetch anything, so git is
+   dead weight and an extra apt dependency. The install is a single layer with
+   `--no-install-recommends` and apt lists cleaned in the same `RUN`.
+3. **Non-root.** Everything runs as uid 1000 (`agent`), including the verifier. The
+   repository and tests are `COPY --chown`ed to that user so the agent can edit
+   `src/parse.js` and write `SOLUTION.md` without a permission fix-up layer.
+
+`network_mode` is declared under `[environment]` in `task.toml` (the field the
+review harness reads) and duplicated under `[network]` for harnesses that use the
+older key.
+
+Verified locally without Docker: `score.py` returns 0.0 on `environment/` and 1.0
+after copying `solution/` over it, unchanged by the Dockerfile revision.
+
 ## Run it
 
 ```bash
