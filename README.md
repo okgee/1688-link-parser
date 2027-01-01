@@ -90,4 +90,4 @@ MIT
 
 ## Related: 1688 Listing Decoder
 
-The parser tells you what a link *is*. [The 1688 Listing Decoder](https://www.aipayminder.com/guide/decoder.html) tells you what a **search page** is hiding: 387 real 1688 listings across 17 categories (street lights, conduit, manhole covers, slipform pavers, container anti-mould, squishy kits), each tagged MAIN / BAIT / HIGH MOQ / OFF-SPEC with price, MOQ, seller and offer ID. The ¥3.19 "6m street light" is a galvanised pole. The ¥13 "traffic signal" is a shoulder lamp. 35% of the rows on a 1688 search page are not the product the search named. PDF + CSV, $19.
+The parser tells you what a link *is*. [The 1688 Listing Decoder](https://www.aipayminder.com/guide/decoder.html) tells you what a **search page** is hiding: 387 real 1688 listings across 17 categories (street lights, conduit, manhole covers, slipform pavers, container anti-mould, squishy kits), each tagged MAIN / BAIT / HIGH MOQ / OFF-SPEC with price, MOQ, seller and offer ID. The ¥3.19 "6m street light" is a galvanised pole. The ¥13 "traffic signal" is a shoulder lamp. 20% of the rows on a 1688 search page are not the product the search named. PDF + CSV, $19.
